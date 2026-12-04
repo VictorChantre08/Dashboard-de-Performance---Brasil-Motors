@@ -4,31 +4,38 @@
 ![SQL](https://img.shields.io/badge/SQL-CC292B?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
-
-
 ## 📝 Sobre o Projeto
-Este projeto de Business Intelligence foi desenvolvido para a **Brasil Motors**, uma loja de veículos, com o objetivo de analisar detalhadamente o desempenho comercial do negócio e facilitar a tomada de decisão estratégica. 
+Este projeto de Business Intelligence foi desenvolvido para a **Brasil Motors**, uma loja de veículos, com o objetivo de analisar o desempenho comercial do negócio e facilitar a tomada de decisão estratégica.
 
-O foco central da solução é transformar dados brutos em insights claros sobre as vendas, avaliando a performance individual dos vendedores, o giro das marcas, a distribuição das vendas em diferentes regiões do país e as preferências de forma de pagamento dos clientes.
+O foco da solução é transformar dados brutos em insights claros sobre as vendas, avaliando a performance individual dos vendedores, o giro das marcas, a distribuição das vendas pelo país e as preferências de forma de pagamento dos clientes.
+
+> **Aviso:** a Brasil Motors e todos os dados deste projeto (clientes, vendedores, vendas e estoque) são **fictícios**, criados para fins de estudo e portfólio. Qualquer semelhança com pessoas ou empresas reais é coincidência.
+
+## 🗂️ Base de Dados
+A base fictícia reúne quatro tabelas, tratadas em Python e disponibilizadas em CSV:
+
+| Tabela | Registros | Arquivo |
+| :--- | :---: | :--- |
+| Vendas (2015 a 2024) | 300 | `dados_limpos_vendas.csv` |
+| Clientes | 40 | `dados_limpos_clientes.csv` |
+| Estoque | 80 | `dados_limpos_estoque.csv` |
+| Vendedores | 10 | `dados_limpos_vendedores.csv` |
 
 ## 🚀 Estrutura e Funcionalidades
-O dashboard foi arquitetado com um menu de navegação lateral em três visões principais, garantindo que a análise siga uma narrativa lógica e direta:
+O dashboard tem um menu de navegação lateral com três visões principais, para que a análise siga uma narrativa lógica e direta:
 
-*   **Página Inicial (Performance de Vendas):** Acompanhamento de KPIs vitais como Unidades Vendidas (300), Faturamento Total (R$ 219 Mi) e Ticket Médio. Inclui a evolução histórica do faturamento, um ranking de desempenho detalhado por vendedor e a distribuição percentual por forma de pagamento (Financiado, À vista e Consórcio).
-*   **Mapa de Vendas (Distribuição Geográfica e Marcas):** Análise espacial destacando os estados com maior volume de negócios, complementada por um detalhamento profundo do faturamento e volume de vendas segmentado por montadora (Jeep, Toyota, Volkswagen, etc.).
-*   **Controle de Estoque (Inventário):** Gestão estratégica do pátio de veículos, monitorando o Lucro Potencial, Custo Total de Estoque e a proporção de carros novos contra usados, além de uma matriz detalhada para auditoria de cada unidade disponível.
+*   **Página Inicial (Performance de Vendas):** KPIs de vendas registradas (300, sendo 259 concluídas, 21 canceladas e 20 em andamento), Faturamento Total (R$ 21,9 Mi) e Ticket Médio (R$ 73 mil). Inclui a evolução do faturamento por ano, o ranking por vendedor e a distribuição por forma de pagamento (Financiado 56%, À vista 27%, Consórcio 17%).
+*   **Mapa de Vendas (Distribuição Geográfica e Marcas):** Análise espacial dos estados com maior volume de negócios, com o faturamento e o volume de vendas por montadora (Jeep, Toyota, Volkswagen, etc.).
+*   **Controle de Estoque (Inventário):** Lucro Potencial (R$ 754 mil), Custo Total de Estoque (R$ 4,5 Mi) e proporção de carros novos e usados (80 veículos no pátio), além de uma tabela para auditar cada unidade.
 
 ## 🛠 Tecnologias e Técnicas Aplicadas
-Para garantir a performance, integridade dos dados e uma excelente experiência de uso, o projeto utilizou as seguintes ferramentas:
-
-*   **Power BI:** Desenvolvimento visual, modelagem de dados e criação de métricas utilizando DAX. Implementação de navegação por botões (Bookmarks/Ações) para criar uma interface no estilo de aplicativo.
-*   **Python:** Utilizado na etapa de tratamento preliminar e limpeza dos dados, garantindo consistência nas informações de vendas e cadastros.
-*   **SQL:** Estruturação e consulta de banco de dados para alimentar as tabelas do dashboard.
-*   **Design de UI/UX:** Aplicação de conceitos de design profissional, utilizando paleta de cores corporativa, alinhamento consistente, agrupamento visual e ícones minimalistas para tornar a leitura dos dados mais fluida.
+*   **Power BI:** Visual, modelagem de dados e métricas em DAX. Navegação por botões (Bookmarks/Ações) para uma interface no estilo de aplicativo.
+*   **Python (pandas):** Tratamento e limpeza dos dados. O script `brasil_motors.py` lê as abas da planilha de origem (vendedores, clientes, estoque e vendas), padroniza os nomes das colunas e exporta um CSV por tabela.
+*   **SQL:** Estruturação e consulta da base para alimentar as tabelas do dashboard.
+*   **Design de UI/UX:** Paleta de cores corporativa, alinhamento consistente, agrupamento visual e ícones minimalistas para facilitar a leitura.
 
 ## 📊 Visualização do Dashboard
-
-Abaixo, as capturas de tela demonstrando a interface final e as visões de análise:
+Capturas de tela da interface final:
 
 | Visão de Vendedores | Mapa e Marcas | Controle de Estoque |
 | :---: | :---: | :---: |
